@@ -1,0 +1,28 @@
+{
+  "name": "social-app",
+  "version": "1.0.0",
+  "description": "An api for social app",
+  "main": "server.js",
+  "dependencies": {
+    "mongoose": "^8.8.4",
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "express-async-handler": "^1.2.0",
+    "express-session": "^1.18.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongose": "^0.0.2-security",
+    "multer": "^1.4.5-lts.1",
+    "nodemon": "^3.1.7",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    
+  },
+  "scripts": {
+    "dev": "./node_modules/nodemon/bin/nodemon.js server.js",
+    "start": "node server.js"
+  },
+  "author": "Alnoor Majzoob",
+  "license": "ISC"
+}
